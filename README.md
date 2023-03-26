@@ -16,3 +16,6 @@
 - Trace the retry ladder so a truncated input is rejected rather than silently accepted.
 - Tighten the state reset so the ordering holds across runs.
 - Fix the pagination cursor so the error survives the round trip instead of being flattened.
+
+### 2023-03-26
+- Unify the config loader so the old behaviour stays reachable behind the same flag.
