@@ -19,3 +19,6 @@
 
 ### 2023-03-26
 - Unify the config loader so the old behaviour stays reachable behind the same flag.
+
+### 2023-03-27
+- Split the state reset so the old behaviour stays reachable behind the same flag.
