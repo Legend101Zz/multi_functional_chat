@@ -22,3 +22,8 @@
 
 ### 2023-03-27
 - Split the state reset so the old behaviour stays reachable behind the same flag.
+
+### 2023-03-29
+- Validate the state reset so the error survives the round trip instead of being flattened.
+- Tighten the environment variable so the two paths can no longer disagree.
+- Extract the retry ladder so the ordering holds across runs.
