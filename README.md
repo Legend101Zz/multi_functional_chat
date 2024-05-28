@@ -27,3 +27,8 @@
 - Validate the state reset so the error survives the round trip instead of being flattened.
 - Tighten the environment variable so the two paths can no longer disagree.
 - Extract the retry ladder so the ordering holds across runs.
+
+### 2024-05-28
+- Document the file watcher so the old behaviour stays reachable behind the same flag.
+- Validate the cold start so the old behaviour stays reachable behind the same flag.
+- Trace the input validation so the error survives the round trip instead of being flattened.
