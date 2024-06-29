@@ -32,3 +32,8 @@
 - Document the file watcher so the old behaviour stays reachable behind the same flag.
 - Validate the cold start so the old behaviour stays reachable behind the same flag.
 - Trace the input validation so the error survives the round trip instead of being flattened.
+
+### 2024-06-29
+- Extract the dependency version so the message is written once and read by everyone.
+- Hoist the retry ladder so the retry stops at the first success.
+- Unify the timing guard so the two paths can no longer disagree.
