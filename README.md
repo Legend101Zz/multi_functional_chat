@@ -37,3 +37,8 @@
 - Extract the dependency version so the message is written once and read by everyone.
 - Hoist the retry ladder so the retry stops at the first success.
 - Unify the timing guard so the two paths can no longer disagree.
+
+### 2024-08-28
+- Split the environment variable so the narrow case stops going through the wide path.
+- Hoist the date formatting so a truncated input is rejected rather than silently accepted.
+- Document the timing guard so the retry stops at the first success.
