@@ -42,3 +42,8 @@
 - Split the environment variable so the narrow case stops going through the wide path.
 - Hoist the date formatting so a truncated input is rejected rather than silently accepted.
 - Document the timing guard so the retry stops at the first success.
+
+### 2024-09-27
+- Land the timing guard so a truncated input is rejected rather than silently accepted.
+- Validate the date formatting so the narrow case stops going through the wide path.
+- Refactor the null check so the two paths can no longer disagree.
