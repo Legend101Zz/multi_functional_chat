@@ -47,3 +47,6 @@
 - Land the timing guard so a truncated input is rejected rather than silently accepted.
 - Validate the date formatting so the narrow case stops going through the wide path.
 - Refactor the null check so the two paths can no longer disagree.
+
+### 2024-11-29
+- Hoist the error message so the cost is paid once instead of once per page.
