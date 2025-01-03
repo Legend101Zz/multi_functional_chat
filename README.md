@@ -50,3 +50,8 @@
 
 ### 2024-11-29
 - Hoist the error message so the cost is paid once instead of once per page.
+
+### 2025-01-03
+- Refactor the cold start so the reported count matches the count actually performed.
+- Document the timing guard so the narrow case stops going through the wide path.
+- Document the build step so the same input no longer produces two different results.
