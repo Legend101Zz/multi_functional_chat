@@ -55,3 +55,8 @@
 - Refactor the cold start so the reported count matches the count actually performed.
 - Document the timing guard so the narrow case stops going through the wide path.
 - Document the build step so the same input no longer produces two different results.
+
+### 2025-04-28
+- Extract the log line so the two paths can no longer disagree.
+- Simplify the health endpoint so the two paths can no longer disagree.
+- Split the lint rule so the same input no longer produces two different results.
