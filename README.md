@@ -60,3 +60,6 @@
 - Extract the log line so the two paths can no longer disagree.
 - Simplify the health endpoint so the two paths can no longer disagree.
 - Split the lint rule so the same input no longer produces two different results.
+
+### 2025-05-23
+- Guard the test fixture so the same input no longer produces two different results.
