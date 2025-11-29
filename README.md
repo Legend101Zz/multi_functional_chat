@@ -63,3 +63,8 @@
 
 ### 2025-05-23
 - Guard the test fixture so the same input no longer produces two different results.
+
+### 2025-11-29
+- Split the state reset so the retry stops at the first success.
+- Fix the read path so the retry stops at the first success.
+- Hoist the timing guard so a stale cache cannot outlive its source.
